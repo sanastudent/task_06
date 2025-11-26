@@ -1,0 +1,30 @@
+[
+  {
+    "sessionId": "7652882f-f5bf-417a-b5a3-e199957778ae",
+    "messageId": 0,
+    "type": "user",
+    "message": "Hello",
+    "timestamp": "2025-11-09T20:26:56.643Z"
+  },
+  {
+    "sessionId": "b08abf6d-4792-44eb-9b39-e79ed8637d4e",
+    "messageId": 0,
+    "type": "user",
+    "message": "/theme",
+    "timestamp": "2025-11-14T13:08:08.161Z"
+  },
+  {
+    "sessionId": "b08abf6d-4792-44eb-9b39-e79ed8637d4e",
+    "messageId": 1,
+    "type": "user",
+    "message": "/auth",
+    "timestamp": "2025-11-14T13:08:26.587Z"
+  },
+  {
+    "sessionId": "b08abf6d-4792-44eb-9b39-e79ed8637d4e",
+    "messageId": 2,
+    "type": "user",
+    "message": "hello",
+    "timestamp": "2025-11-14T13:10:18.846Z"
+  }
+]

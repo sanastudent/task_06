@@ -1,0 +1,93 @@
+[
+  {
+    "sessionId": "20ef22f4-e52d-4fc3-9643-ffc2ceb8a789",
+    "messageId": 0,
+    "type": "user",
+    "message": "## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,\n\n## 🧭 General Rules- Follow clear, simple,",
+    "timestamp": "2025-11-20T17:05:38.947Z"
+  },
+  {
+    "sessionId": "20ef22f4-e52d-4fc3-9643-ffc2ceb8a789",
+    "messageId": 1,
+    "type": "user",
+    "message": "/memory refresh",
+    "timestamp": "2025-11-20T17:07:48.666Z"
+  },
+  {
+    "sessionId": "20ef22f4-e52d-4fc3-9643-ffc2ceb8a789",
+    "messageId": 2,
+    "type": "user",
+    "message": "Read all gemini.md and initialize my project and build its structure",
+    "timestamp": "2025-11-20T17:10:52.674Z"
+  },
+  {
+    "sessionId": "20ef22f4-e52d-4fc3-9643-ffc2ceb8a789",
+    "messageId": 3,
+    "type": "user",
+    "message": "/memory refresh",
+    "timestamp": "2025-11-20T17:11:55.491Z"
+  },
+  {
+    "sessionId": "20ef22f4-e52d-4fc3-9643-ffc2ceb8a789",
+    "messageId": 4,
+    "type": "user",
+    "message": "Read all gemini.md ad initialize my project and build its structure",
+    "timestamp": "2025-11-20T17:12:50.153Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 0,
+    "type": "user",
+    "message": "/memory add Follow clear simple and maintainable coding practices. Provide short explanation unless asked for detailed ones. Always ask before making changes that can affect multiple files.When unsure about user intent, ask a clarifying question.Coding style (Generic) Prefer readability over complexity . Use descriptive variable, function and files names.Include comment when logic isn't obvious . Kepp functions small and modular . Follow language idiomatic conventions(Pythonic , Go friendly, JS-idiomatic etc)",
+    "timestamp": "2025-11-21T07:32:42.521Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 1,
+    "type": "user",
+    "message": "Read all GEMINI.md and initialize my project and build its structure",
+    "timestamp": "2025-11-21T07:38:17.134Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 2,
+    "type": "user",
+    "message": "Read all GEMINI.md and initialize my project and build its structure",
+    "timestamp": "2025-11-21T07:39:10.297Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 3,
+    "type": "user",
+    "message": "delete all changes what i've command you in last command",
+    "timestamp": "2025-11-21T07:43:25.427Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 4,
+    "type": "user",
+    "message": "Read GEMINI.md file to initialize my project and build its structure",
+    "timestamp": "2025-11-21T07:45:19.624Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 5,
+    "type": "user",
+    "message": "Read the context of GEMINI.md files located in my folder'r root and initialize my project",
+    "timestamp": "2025-11-21T07:48:01.697Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 6,
+    "type": "user",
+    "message": "/memory refresh",
+    "timestamp": "2025-11-21T08:06:08.790Z"
+  },
+  {
+    "sessionId": "8ea2edc2-0794-463c-9e6b-530936756fa8",
+    "messageId": 7,
+    "type": "user",
+    "message": "Read @features/transactions/GEMINI.md file and build transaction feature",
+    "timestamp": "2025-11-21T08:07:05.430Z"
+  }
+]

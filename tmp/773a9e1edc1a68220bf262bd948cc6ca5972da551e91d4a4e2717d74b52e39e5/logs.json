@@ -1,0 +1,93 @@
+[
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 0,
+    "type": "user",
+    "message": "make a folder called Sana",
+    "timestamp": "2025-11-14T14:22:26.569Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 1,
+    "type": "user",
+    "message": "create a readme file and write about pakistan init",
+    "timestamp": "2025-11-14T14:25:04.670Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 2,
+    "type": "user",
+    "message": "create a gemini md file",
+    "timestamp": "2025-11-14T14:27:57.482Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 3,
+    "type": "user",
+    "message": "/memory refresh",
+    "timestamp": "2025-11-14T14:46:04.856Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 4,
+    "type": "user",
+    "message": "/memory refresh",
+    "timestamp": "2025-11-14T14:46:19.930Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 5,
+    "type": "user",
+    "message": "analyze the gemini.md file and start woring on the project",
+    "timestamp": "2025-11-14T14:47:05.467Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 6,
+    "type": "user",
+    "message": "analyze the Gemini md file in the project structure and start working on that project",
+    "timestamp": "2025-11-14T14:54:18.309Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 7,
+    "type": "user",
+    "message": "/memory refresh",
+    "timestamp": "2025-11-14T14:57:03.011Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 8,
+    "type": "user",
+    "message": "analyze the Gemini md file in the project structure and start working on that project",
+    "timestamp": "2025-11-14T14:57:15.018Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 9,
+    "type": "user",
+    "message": "you created a wrong project directory so once again read all gemini.md and analyze the Gemini.md file in the project structure and start working on that project",
+    "timestamp": "2025-11-14T15:11:04.875Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 10,
+    "type": "user",
+    "message": "now read",
+    "timestamp": "2025-11-14T15:15:12.312Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 11,
+    "type": "user",
+    "message": "now read gemini.md and follow these features for project directory",
+    "timestamp": "2025-11-14T15:15:46.067Z"
+  },
+  {
+    "sessionId": "964040ef-6002-4b7e-b16d-61aaed8aa7db",
+    "messageId": 12,
+    "type": "user",
+    "message": "now read gemini.md and follow these features for project directory",
+    "timestamp": "2025-11-14T15:19:57.180Z"
+  }
+]

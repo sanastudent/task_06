@@ -1,0 +1,36 @@
+{
+  "sessionId": "b08abf6d-4792-44eb-9b39-e79ed8637d4e",
+  "projectHash": "f12aea1d87c8868fd94984d1f8bdd9ad953166ada8230984545597beef20378b",
+  "startTime": "2025-11-14T13:10:21.855Z",
+  "lastUpdated": "2025-11-14T13:10:24.262Z",
+  "messages": [
+    {
+      "id": "b4f084b3-4427-49fc-a08c-4e58264bd53e",
+      "timestamp": "2025-11-14T13:10:21.855Z",
+      "type": "user",
+      "content": "hello"
+    },
+    {
+      "id": "55123c75-7428-48d5-b62d-717c1c737f9f",
+      "timestamp": "2025-11-14T13:10:24.262Z",
+      "type": "gemini",
+      "content": "Hello! How can I help you today?",
+      "thoughts": [
+        {
+          "subject": "Composing a Response",
+          "description": "I'm focusing on crafting a suitable greeting. Considering a simple \"hello\" seems appropriate, echoing the user's initial communication. I might add a slight variation to show engagement, but simplicity is key here.",
+          "timestamp": "2025-11-14T13:10:24.247Z"
+        }
+      ],
+      "tokens": {
+        "input": 5452,
+        "output": 9,
+        "cached": 0,
+        "thoughts": 15,
+        "tool": 0,
+        "total": 5476
+      },
+      "model": "gemini-2.5-flash"
+    }
+  ]
+}
